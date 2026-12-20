@@ -1,0 +1,1 @@
+"""Private onboarding-message repository."""
